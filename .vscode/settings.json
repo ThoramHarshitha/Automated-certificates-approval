@@ -1,0 +1,11 @@
+{
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "javascript.preferences.importModuleSpecifier": "relative",
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/backend": true
+  }
+}
+
+
+
